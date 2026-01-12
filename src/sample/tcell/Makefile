@@ -14,7 +14,7 @@ GCC=gcc #$(XCC)
 # Command for Intel C Compiler
 ICC=icc
 # Optimization options for C Compilers
-OPT=-O3 -msse4.2 -g $(MOPT)
+OPT=-O2 -msse4.2 -g $(MOPT)
 
 # Keyword for L-Closures and Closures in XC Cube. Don't modify.
 XCCOPT=-DCT=lightweight
